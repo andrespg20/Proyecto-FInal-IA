@@ -1,0 +1,154 @@
+{
+ "ga": {
+  "antes": [
+   {
+    "semilla": 101,
+    "distancia": 80.05119999999964,
+    "obstaculos": 0,
+    "tiempo": 2.1333333333333333,
+    "aptitud": 80.05119999999964
+   },
+   {
+    "semilla": 102,
+    "distancia": 80.05119999999964,
+    "obstaculos": 0,
+    "tiempo": 2.1333333333333333,
+    "aptitud": 80.05119999999964
+   },
+   {
+    "semilla": 103,
+    "distancia": 80.05119999999964,
+    "obstaculos": 0,
+    "tiempo": 2.1333333333333333,
+    "aptitud": 80.05119999999964
+   },
+   {
+    "semilla": 104,
+    "distancia": 80.05119999999964,
+    "obstaculos": 0,
+    "tiempo": 2.1333333333333333,
+    "aptitud": 80.05119999999964
+   },
+   {
+    "semilla": 105,
+    "distancia": 80.05119999999964,
+    "obstaculos": 0,
+    "tiempo": 2.1333333333333333,
+    "aptitud": 80.05119999999964
+   }
+  ],
+  "despues": [
+   {
+    "semilla": 101,
+    "distancia": 3399.6000000000026,
+    "obstaculos": 59,
+    "tiempo": 50.0,
+    "aptitud": 9299.600000000002
+   },
+   {
+    "semilla": 102,
+    "distancia": 3399.6000000000026,
+    "obstaculos": 58,
+    "tiempo": 50.0,
+    "aptitud": 9199.600000000002
+   },
+   {
+    "semilla": 103,
+    "distancia": 3399.6000000000026,
+    "obstaculos": 60,
+    "tiempo": 50.0,
+    "aptitud": 9399.600000000002
+   },
+   {
+    "semilla": 104,
+    "distancia": 3399.6000000000026,
+    "obstaculos": 63,
+    "tiempo": 50.0,
+    "aptitud": 9699.600000000002
+   },
+   {
+    "semilla": 105,
+    "distancia": 3399.6000000000026,
+    "obstaculos": 59,
+    "tiempo": 50.0,
+    "aptitud": 9299.600000000002
+   }
+  ]
+ },
+ "pso": {
+  "antes": [
+   {
+    "semilla": 101,
+    "distancia": 111.75999999999932,
+    "obstaculos": 1,
+    "tiempo": 2.933333333333333,
+    "aptitud": 211.7599999999993
+   },
+   {
+    "semilla": 102,
+    "distancia": 243.33639999999716,
+    "obstaculos": 4,
+    "tiempo": 6.033333333333333,
+    "aptitud": 643.3363999999972
+   },
+   {
+    "semilla": 103,
+    "distancia": 160.3523999999987,
+    "obstaculos": 2,
+    "tiempo": 4.116666666666666,
+    "aptitud": 360.35239999999874
+   },
+   {
+    "semilla": 104,
+    "distancia": 135.46199999999908,
+    "obstaculos": 2,
+    "tiempo": 3.5166666666666666,
+    "aptitud": 335.4619999999991
+   },
+   {
+    "semilla": 105,
+    "distancia": 322.1519999999953,
+    "obstaculos": 6,
+    "tiempo": 7.75,
+    "aptitud": 922.1519999999953
+   }
+  ],
+  "despues": [
+   {
+    "semilla": 101,
+    "distancia": 3399.6000000000026,
+    "obstaculos": 59,
+    "tiempo": 50.0,
+    "aptitud": 9299.600000000002
+   },
+   {
+    "semilla": 102,
+    "distancia": 3399.6000000000026,
+    "obstaculos": 58,
+    "tiempo": 50.0,
+    "aptitud": 9199.600000000002
+   },
+   {
+    "semilla": 103,
+    "distancia": 3399.6000000000026,
+    "obstaculos": 60,
+    "tiempo": 50.0,
+    "aptitud": 9399.600000000002
+   },
+   {
+    "semilla": 104,
+    "distancia": 3399.6000000000026,
+    "obstaculos": 63,
+    "tiempo": 50.0,
+    "aptitud": 9699.600000000002
+   },
+   {
+    "semilla": 105,
+    "distancia": 3399.6000000000026,
+    "obstaculos": 59,
+    "tiempo": 50.0,
+    "aptitud": 9299.600000000002
+   }
+  ]
+ }
+}

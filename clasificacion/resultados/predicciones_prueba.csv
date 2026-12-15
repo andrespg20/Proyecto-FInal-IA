@@ -1,0 +1,33 @@
+texto,real,Naive Bayes,Random Forest
+The users should be able to easily use the system to successfully complete their budgets  within the stipulated time for completion. With a week of training prior to product implementation  98% of the users shall complete their budgets within the stipulated time.,Usabilidad,Usabilidad,Usabilidad
+All authorized users  once authenticated must be able to logon to the Disputes System,Seguridad,Seguridad,Seguridad
+System shall let existing customers log into the website with their email address and password in under 5 seconds.,Rendimiento,Rendimiento,Rendimiento
+The response shall be fast enough to avoid interrupting the user's flow of thought.  90% of tasks shall complete within 5 seconds.  98% of tasks shall complete within 8 seconds.,Rendimiento,Rendimiento,Rendimiento
+The product shall provide Asynchronous Messaging.The product shall provide asynchronous messaging to enable parallel processing and reduce the overhead in communications,Rendimiento,Usabilidad,Seguridad
+The Disputes application shall ensure that only users with the appropriate access level are allowed to initiate dispute requests.,Seguridad,Seguridad,Seguridad
+The product shall have the ability to receive automatic software updates as new threats emerge.  100% of customers will be able to receive automatic software updates transmitted to the installed product.,Seguridad,Usabilidad,Usabilidad
+The product shall allow for intuitive searching of available conference rooms.,Usabilidad,Usabilidad,Funcional
+The Disputes System must provide the user the ability to initiate a single dispute case on multiple transactions that belong to a single merchant.,Funcional,Funcional,Funcional
+The product shall synchronize contacts and appointments in an acceptable time.,Rendimiento,Rendimiento,Rendimiento
+If projected  the data must be readable.  On a 10x10 projection screen  90% of viewers must be able to read Event / Activity data from a viewing distance of 30,Usabilidad,Rendimiento,Seguridad
+System shall let administrator de-activate a customer account in under 1 minute. Customer will no longer be able to access the website.,Rendimiento,Rendimiento,Rendimiento
+The system shall offer a display of all the Events in the exercise.,Funcional,Funcional,Funcional
+The website shall protect itself from intentional abuse  and notify the administrator at all occurrences.,Seguridad,Seguridad,Funcional
+Only authorized users shall have access to the portion of the system that interfaces with CampusConnect.,Seguridad,Seguridad,Seguridad
+Program Administrators/Nursing Staff Members shall have the ability to modify information relating to a Clinical Lab Section  including the clinical site name  the department/section for the lab  the class  instructor  day and time of lab  and contact information.,Funcional,Funcional,Funcional
+The list of dispute cases that are displayed after a search is performed must be color coded for easy identification of dispute cases based upon the dispute case status.,Usabilidad,Funcional,Funcional
+The product shall synchronize with the office system every hour.,Rendimiento,Usabilidad,Funcional
+The verbiage used within the system shall be consistent with Standard English and the terminology of the national Nursing Community.,Usabilidad,Usabilidad,Usabilidad
+The product shall be intuitive and self-explanatory.  :  90% of new users shall be able to start the display of Events or Activities within 90 minutes of using the product.,Usabilidad,Usabilidad,Usabilidad
+Website must be able to support free trial periods with various parameters set by the Izogn Manager.,Funcional,Rendimiento,Rendimiento
+A customer can only stream a movie if they purchased it  and are within the 2 day viewing period.,Seguridad,Rendimiento,Funcional
+System shall let administrator add/remove movies on the website in under 5 minutes.  Entered movie information will be stored in the database and will now be available on the website.,Rendimiento,Rendimiento,Seguridad
+The WCS system shall not allow automatic logins by any user. Cookies containing WCS login information about a user will not be stored on a user's computer.,Seguridad,Seguridad,Seguridad
+A new user shall be able to navigate through the league and team pages within 30 seconds of reaching the start-up page.,Usabilidad,Seguridad,Rendimiento
+The product shall use symbols and words that are naturally understandable by the realtor community.,Usabilidad,Usabilidad,Usabilidad
+The response time of general student management tasks shall take no longer than 5 seconds and the response time of schedule generation shall take no longer than 30 seconds.,Rendimiento,Rendimiento,Rendimiento
+Product formula ingredients shall allow defining substitutionary ingredients.,Funcional,Funcional,Funcional
+One insurance company shall not be able to view another insurance companys claim data.,Seguridad,Seguridad,Seguridad
+The product shall allow an organizer to invite other employees to meetings.,Funcional,Usabilidad,Funcional
+The leads washing functionality will have an interface in which lead data parameters can be maintained.,Funcional,Funcional,Funcional
+Program Administrators and Nursing Staff Members shall be able to add a new clinical lab section for an existing clinical class into the System.,Funcional,Funcional,Funcional
