@@ -1,7 +1,5 @@
 # Proyectos finales de Inteligencia Artificial
 
-Andrés Pérez García, Ingeniería de Software, Universidad Veracruzana.
-
 Primero instala lo necesario:
 
     pip install -r requirements.txt
